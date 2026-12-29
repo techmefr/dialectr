@@ -1,2 +1,7 @@
 overrides:
+  'postcss-selector-parser@>=7.0.0 <7.1.8': ^7.1.8
+  'semver@>=7.0.0 <7.8.6': ^7.8.6
+  'svgo>css-select': ^7.0.0
+  'hast-util-from-html>parse5': ^8.1.1
+  'hast-util-raw>parse5': ^8.1.1
   'css-what@<8.1.0': ^8.1.0
